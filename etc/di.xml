@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * Aimane Couissi - https://aimanecouissi.com
+ * Copyright © Aimane Couissi 2026–present. All rights reserved.
+ * Licensed under the MIT License. See LICENSE for details.
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+    <type name="Magento\Framework\View\Element\UiComponent\DataProvider\CollectionFactory">
+        <arguments>
+            <argument name="collections" xsi:type="array">
+                <item name="negotiable_quote_grid_data_source" xsi:type="string">AimaneCouissi\NegotiableQuoteGridExpirationDate\Model\ResourceModel\Grid\Collection</item>
+            </argument>
+        </arguments>
+    </type>
+    <type name="AimaneCouissi\NegotiableQuoteGridExpirationDate\Model\ResourceModel\Grid\Collection">
+        <arguments>
+            <argument name="mainTable" xsi:type="string">negotiable_quote_grid</argument>
+            <argument name="resourceModel" xsi:type="string">Magento\NegotiableQuote\Model\ResourceModel\QuoteGrid</argument>
+        </arguments>
+    </type>
+</config>
